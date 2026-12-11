@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Shadowsec License</title>
+<link rel="icon" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#000;--s1:#0b0b0b;--s2:#171717;--ln:#2b2b2b;--tx:#f2f2f2;--mt:#8c8c8c;
+--serif:'Newsreader',Georgia,'Times New Roman',serif;--sans:'IBM Plex Sans','Segoe UI',system-ui,sans-serif;--mono:'IBM Plex Mono',Consolas,monospace;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box;margin:0}[hidden]{display:none!important}
+body{background:var(--bg);color:var(--tx);font:14.5px/1.5 var(--sans);min-height:100vh}
+:focus-visible{outline:2px solid #fff;outline-offset:2px}
+button,input{font:inherit;color:inherit}
+.btn{background:var(--s2);border:1px solid var(--ln);border-radius:6px;padding:8px 14px;cursor:pointer;transition:border-color .15s,background .15s}
+.btn:hover{border-color:#8c8c8c}
+.btn.pri{background:#fff;border-color:#fff;color:#000;font-weight:600}.btn.pri:hover{background:#d9d9d9}
+.btn.sm{padding:5px 10px;font-size:13px}
+input{background:var(--bg);border:1px solid var(--ln);border-radius:6px;padding:9px 12px;width:100%}
+input:focus{border-color:#fff;outline:none}input[type=checkbox]{width:auto;accent-color:#fff;margin:0 8px 0 0;vertical-align:-2px}
+label,.fl{display:block;color:var(--mt);font-size:13px;margin-bottom:14px}label input:not([type=checkbox]){margin-top:6px;color:var(--tx)}.fl{margin-bottom:6px}
+.chk{color:var(--tx)}
+.gate{min-height:100vh;display:grid;grid-template-columns:1.1fr 1fr}
+.art{background:var(--s1);border-right:1px solid var(--ln);display:grid;place-items:center;padding:40px}
+.art img{width:min(78%,470px);animation:rise 1.4s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
+.gf{display:grid;place-items:center;padding:40px 24px}.gf form{width:min(340px,100%)}
+.gf h1{font:400 38px/1.1 var(--serif);margin-bottom:8px}.gf p{color:var(--mt);margin-bottom:28px}
+.gf .btn{width:100%;padding:10px}.err{color:#fff;margin:14px 0 0!important;min-height:20px}
+.wrap{max-width:1180px;margin:0 auto;padding:22px 20px 60px}
+.hd{display:flex;align-items:center;gap:12px;margin-bottom:22px}.hd img{width:40px;height:40px;object-fit:contain}.hd h1{font:400 23px var(--serif);flex:1}
+.ledger{background:var(--s1);border:1px solid var(--ln);border-radius:10px;overflow:hidden;display:grid;grid-template-columns:repeat(5,1fr)}
+.ledger>div{padding:16px 20px 14px;border-right:1px solid var(--ln)}.ledger>div:nth-child(5){border-right:0}
+.ledger span{display:flex;align-items:center;gap:8px;color:var(--mt);font-size:13px}
+.ledger b{display:block;font:400 42px/1.15 var(--serif);font-variant-numeric:lining-nums tabular-nums;margin-top:4px}
+.bar{grid-column:1/-1;display:flex;height:6px;border-top:1px solid var(--ln);background:var(--bg)}.bar i{height:100%;width:0;transition:width 1s cubic-bezier(.2,.7,.2,1)}
+.mk{display:inline-block;width:9px;height:9px;flex:none}
+.mk.all{border:1.5px solid #fff;border-radius:2px}.mk.active{border-radius:50%;background:#fff}
+.mk.paused{border-radius:50%;border:1.5px solid #fff;background:linear-gradient(90deg,#fff 50%,transparent 50%)}
+.mk.banned{background:#fff}.mk.expired{border-radius:50%;border:1.5px solid #6f6f6f}
+.row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;background:var(--s1);border:1px solid var(--ln);border-radius:10px;padding:11px 16px;margin-top:12px}
+.row>span{color:var(--mt);font-size:13px}.row code{font:400 13.5px var(--mono);flex:1;min-width:200px;word-break:break-all}
+.row .grow{flex:1;min-width:220px}.row.on{background:#fff;color:#000;border-color:#fff}.row.on .btn{background:#000;color:#fff;border-color:#000}.row.on b{font-weight:600}
+.arm{background:#fff!important;color:#000!important;border-color:#fff!important}
+.note{margin-top:12px;border:1px solid var(--ln);border-left:3px solid #fff;background:var(--s1);border-radius:6px;padding:12px 16px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.note code{font:400 13.5px var(--mono);background:var(--s2);padding:2px 7px;border-radius:4px}.note div{flex:1;min-width:240px}.note small{display:block;color:var(--mt);margin-top:2px}
+.panel{background:var(--s1);border:1px solid var(--ln);border-radius:10px;margin-top:12px}
+.tools{display:flex;gap:14px;align-items:center;flex-wrap:wrap;padding:12px 16px;border-bottom:1px solid var(--ln)}
+.tabs{display:flex;gap:2px;flex:1;flex-wrap:wrap}.tabs button{background:none;border:0;border-bottom:2px solid transparent;color:var(--mt);padding:6px 10px;cursor:pointer}
+.tabs button:hover{color:#fff}.tabs button.on{color:#fff;border-color:#fff}.tabs em{font-style:normal;font-size:12.5px;margin-left:5px;font-variant-numeric:tabular-nums}
+.tools input{width:220px}
+.tw{overflow-x:auto}table{width:100%;border-collapse:collapse;min-width:940px}
+th{text-align:left;font-weight:500;color:var(--mt);font-size:13px;padding:10px 16px;border-bottom:1px solid var(--ln)}
+td{padding:12px 16px;border-bottom:1px solid #1d1d1d;vertical-align:middle}tbody tr:last-child td{border-bottom:0}tbody tr:hover{background:#121212}
+td small{display:block;color:var(--mt);font-size:12.5px}
+.mono{font-family:var(--mono);font-size:13px}.hw{cursor:pointer;background:none;border:0;padding:0}.hw:hover{text-decoration:underline}
+.st{display:inline-flex;align-items:center;gap:8px}.st.active,.st.banned{color:#fff}.st.banned{font-weight:600}.st.paused{color:#cfcfcf}.st.expired{color:#7a7a7a}
+.acts{display:flex;flex-wrap:wrap;gap:2px}.acts button{background:none;border:0;color:var(--mt);padding:5px 8px;border-radius:5px;font-size:13px;cursor:pointer}
+.acts button:hover{background:var(--s2);color:#fff}
+.empty{padding:44px 16px;text-align:center;color:var(--mt)}
+dialog{background:var(--s1);color:var(--tx);border:1px solid #444;border-radius:12px;padding:26px;width:min(420px,92vw);margin:auto}
+dialog::backdrop{background:rgba(0,0,0,.8)}dialog h2{font:400 26px var(--serif);margin-bottom:18px}.dr{display:flex;gap:10px;justify-content:flex-end;margin-top:6px}
+.seg{display:flex;border:1px solid var(--ln);border-radius:6px;overflow:hidden;margin-bottom:14px}
+.seg button{flex:1;background:var(--bg);border:0;border-right:1px solid var(--ln);padding:9px;cursor:pointer;color:var(--mt)}.seg button:last-child{border-right:0}
+.seg button:hover{color:#fff}.seg button.on{background:#fff;color:#000;font-weight:600}
+#toast{position:fixed;left:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));background:#fff;color:#000;border-radius:6px;padding:10px 14px;display:none;z-index:9;font-weight:500}
+@media(max-width:860px){.gate{grid-template-columns:1fr}.art{border-right:0;border-bottom:1px solid var(--ln);padding:28px}.art img{width:170px}
+.ledger{grid-template-columns:repeat(2,1fr)}.ledger>div{border-bottom:1px solid var(--ln)}.ledger>div:nth-child(2n){border-right:0}.ledger>div:nth-child(5){grid-column:1/-1;border-bottom:0}.tools input{width:100%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<main id="login" class="gate">
+ <div class="art"><img src="/logo.png" alt="Logo Shadowsec"></div>
+ <div class="gf"><form id="lf"><h1>Shadowsec License</h1><p>Masuk untuk mengelola license software.</p>
+  <label>Username<input id="lu" autocomplete="username" required></label>
+  <label>Password<input id="lp" type="password" autocomplete="current-password" required></label>
+  <button class="btn pri">Masuk</button><p class="err" id="lerr" role="alert"></p></form></div>
+</main>
+
+<div id="app" class="wrap" hidden>
+ <header class="hd"><img src="/logo.png" alt=""><h1>Shadowsec License</h1><button class="btn sm" id="out">Keluar</button></header>
+ <section class="ledger" aria-label="Ringkasan license">
+  <div><span><i class="mk all"></i>Total license</span><b id="s-total">0</b></div>
+  <div><span><i class="mk active"></i>Aktif</span><b id="s-active">0</b></div>
+  <div><span><i class="mk paused"></i>Paused</span><b id="s-paused">0</b></div>
+  <div><span><i class="mk banned"></i>Banned</span><b id="s-banned">0</b></div>
+  <div><span><i class="mk expired"></i>Expired</span><b id="s-expired">0</b></div>
+  <div class="bar"><i style="background:#fff" id="b-active"></i><i style="background:#8f8f8f" id="b-paused"></i><i style="background:repeating-linear-gradient(45deg,#fff 0 2px,#000 2px 4px)" id="b-banned"></i><i style="background:#3a3a3a" id="b-expired"></i></div>
+ </section>
+ <section class="row" id="mt"><span>Mode app</span><div class="grow" id="mt-t"></div><button class="btn sm" id="mt-b"></button></section>
+ <section class="row"><span>API key</span><code id="apikey"></code>
+  <button class="btn sm" id="k-show">Tampilkan</button><button class="btn sm" id="k-copy">Copy</button><button class="btn sm" id="k-regen">Regenerate</button></section>
+ <div class="note" id="note" hidden><div><b>License dibuat.</b> User <code id="n-u"></code> Password <code id="n-p"></code><small>Simpan sekarang, password tidak akan ditampilkan lagi.</small></div><button class="btn sm" id="n-copy">Copy login</button></div>
+ <section class="panel">
+  <div class="tools"><nav class="tabs" id="tabs"></nav><input id="q" type="search" placeholder="Cari user atau HWID" aria-label="Cari"><button class="btn pri" id="new">Buat license</button></div>
+  <div class="tw"><table><thead><tr><th>User</th><th>Password</th><th>HWID</th><th>Berlaku sampai</th><th>Status</th><th>Action</th></tr></thead><tbody id="tb"></tbody></table></div>
+ </section>
+</div>
+
+<dialog id="d-new"><form method="dialog" id="f-new"><h2>Buat license</h2>
+ <label>Username<input id="nu" required pattern="[\w.\-]{3,32}" title="3-32 karakter: huruf, angka, titik, strip"></label>
+ <label>Password (kosongkan untuk dibuat otomatis)<input id="np"></label>
+ <div class="fl">Masa berlaku</div>
+ <div class="seg" id="seg-new" data-amt="new-amt"><button type="button" data-u="lifetime">Lifetime</button><button type="button" data-u="hours">Jam</button><button type="button" data-u="days">Hari</button></div>
+ <label>Jumlah hari<input id="new-amt" type="number" min="1" step="1"></label>
+ <div class="dr"><button type="button" class="btn" data-close>Batal</button><button class="btn pri">Buat license</button></div></form></dialog>
+<dialog id="d-ext"><form method="dialog" id="f-ext"><h2>Perpanjang license</h2>
+ <div class="fl">Tambah waktu</div>
+ <div class="seg" id="seg-ext" data-amt="ext-amt"><button type="button" data-u="hours">Jam</button><button type="button" data-u="days">Hari</button></div>
+ <label>Jumlah hari<input id="ext-amt" type="number" min="1" step="1" required></label>
+ <div class="dr"><button type="button" class="btn" data-close>Batal</button><button class="btn pri">Perpanjang</button></div></form></dialog>
+<dialog id="d-mt"><form method="dialog" id="f-mt"><h2>Aktifkan maintenance</h2>
+ <label>Pesan untuk user (opsional)<input id="mm" maxlength="200" placeholder="Contoh: Update v2.1, kembali jam 20.00"></label>
+ <label class="chk"><input type="checkbox" id="mc" checked>Tambahkan lama maintenance ke masa berlaku semua license</label>
+ <p style="color:var(--mt);font-size:13px;margin-bottom:14px">Selama maintenance aktif, semua login dari software ditolak.</p>
+ <div class="dr"><button type="button" class="btn" data-close>Batal</button><button class="btn pri">Aktifkan maintenance</button></div></form></dialog>
+<div id="toast" role="status"></div>
+<script>
+const $=id=>document.getElementById(id);
+const ss={get(){try{return sessionStorage.getItem('ss_t')||''}catch{return''}},set(v){try{sessionStorage.setItem('ss_t',v)}catch{}},del(){try{sessionStorage.removeItem('ss_t')}catch{}}};
+let T=ss.get(),D=null,F='all',showKey=false,extId=null,lastCred='';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LBL={all:'Semua',active:'Active',paused:'Paused',banned:'Banned',expired:'Expired'};
+const DONE={pause:'License di-pause',resume:'License dilanjutkan',ban:'HWID di-ban',unban:'Ban dicabut',resethwid:'HWID di-reset',delete:'License dihapus',extend:'License diperpanjang'};
+const UL={lifetime:'',hours:'Jumlah jam',days:'Jumlah hari'};
+function toast(m){const t=$('toast');t.textContent=m;t.style.display='block';clearTimeout(t._t);t._t=setTimeout(()=>t.style.display='none',3500)}
+function copy(t,m='Disalin'){try{navigator.clipboard.writeText(t)}catch{}toast(m)}
+function arm(b,fn){if(b._a){clearTimeout(b._t);b._a=0;b.classList.remove('arm');b.textContent=b._x;return fn()}
+ b._a=1;b._x=b.textContent;b.classList.add('arm');b.textContent='Yakin?';b._t=setTimeout(()=>{b._a=0;b.classList.remove('arm');b.textContent=b._x},3000)}
+function seg(id,def){const el=$(id),inp=$(el.dataset.amt),lab=inp.parentNode;
+ const set=u=>{el.dataset.v=u;el.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.u===u));lab.hidden=u==='lifetime';inp.required=u!=='lifetime';lab.firstChild.nodeValue=UL[u];if(u!=='lifetime')inp.value=u==='hours'?24:30};
+ el.onclick=e=>{const b=e.target.closest('button');if(b)set(b.dataset.u)};set(def)}
+async function api(p,m='GET',b){const r=await fetch(p,{method:m,headers:{'Content-Type':'application/json',Authorization:'Bearer '+T},body:b?JSON.stringify(b):undefined});
+ if(r.status===401&&T){logout();throw 0}const j=await r.json();if(!r.ok){toast(j.error||'Terjadi kesalahan');throw 0}return j}
+function logout(){T='';ss.del();$('app').hidden=true;$('login').hidden=false}
+$('lf').onsubmit=async e=>{e.preventDefault();$('lerr').textContent='';
+ const r=await fetch('/admin/api/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({username:$('lu').value,password:$('lp').value})});
+ const j=await r.json();if(!r.ok){$('lerr').textContent='Username atau password salah.';return}T=j.token;ss.set(T);load()};
+$('out').onclick=logout;
+async function load(){try{D=await api('/admin/api/licenses')}catch{return}
+ $('login').hidden=true;$('app').hidden=false;const s=D.stats;
+ for(const k of ['total','active','paused','banned','expired'])$('s-'+k).textContent=s[k];
+ for(const k of ['active','paused','banned','expired'])$('b-'+k).style.width=(s.total?s[k]/s.total*100:0)+'%';
+ renderKey();renderMt();render()}
+function renderKey(){$('apikey').textContent=showKey?D.apikey:D.apikey.slice(0,10)+'•'.repeat(22);$('k-show').textContent=showKey?'Sembunyikan':'Tampilkan'}
+$('k-show').onclick=()=>{showKey=!showKey;renderKey()};
+$('k-copy').onclick=()=>copy(D.apikey,'API key disalin');
+$('k-regen').onclick=e=>arm(e.target,async()=>{await api('/admin/api/apikey/regen','POST');toast('API key dibuat ulang, update software kamu');load()});
+function renderMt(){const m=D.maintenance;$('mt').classList.toggle('on',m.on);
+ $('mt-t').innerHTML=m.on?`<b>Maintenance aktif</b> sejak ${new Date(m.since*1000).toLocaleString('id-ID')}. Semua login diblokir${m.message?': '+esc(m.message):'.'}`:'<b>Online.</b> Semua license bisa login.';
+ $('mt-b').textContent=m.on?'Matikan maintenance':'Aktifkan maintenance'}
+async function setMt(on,message,compensate){await api('/admin/api/maintenance','POST',{on,message,compensate});toast(on?'Maintenance diaktifkan':'Maintenance dimatikan');load()}
+$('mt-b').onclick=e=>{if(D.maintenance.on)arm(e.target,()=>setMt(false));else $('d-mt').showModal()};
+$('f-mt').onsubmit=()=>setMt(true,$('mm').value,$('mc').checked);
+const ago=t=>{if(!t)return'Belum pernah login';const d=Math.floor(Date.now()/1000)-t;return d<90?'Login baru saja':d<3600?`Login ${Math.round(d/60)} menit lalu`:d<86400?`Login ${Math.round(d/3600)} jam lalu`:`Login ${Math.round(d/86400)} hari lalu`};
+function render(){const n=Math.floor(Date.now()/1000),q=$('q').value.toLowerCase(),c={all:D.rows.length};
+ for(const r of D.rows)c[r.display]=(c[r.display]||0)+1;
+ $('tabs').innerHTML=Object.keys(LBL).map(k=>`<button class="${F===k?'on':''}" data-f="${k}">${LBL[k]}<em>${c[k]||0}</em></button>`).join('');
+ const rows=D.rows.filter(r=>(F==='all'||r.display===F)&&(r.username.toLowerCase().includes(q)||r.hwid.toLowerCase().includes(q)));
+ $('tb').innerHTML=rows.map(r=>{const rem=r.expires_at-n;
+  const left=rem<=0?'Sudah berakhir':rem<172800?Math.ceil(rem/3600)+' jam lagi':Math.ceil(rem/86400)+' hari lagi';
+  const ex=r.expires_at?`${new Date(r.expires_at*1000).toLocaleString('id-ID',{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'})}<small>${left}</small>`:'Lifetime';
+  const hw=r.hwid?`<button class="hw mono" data-copy="${esc(r.hwid)}" title="Klik untuk copy: ${esc(r.hwid)}">${esc(r.hwid.slice(0,16))}…</button><small>Terkunci, 1 HWID 1 device</small>`:'<span style="color:var(--mt)">Belum terikat</span><small>Terkunci saat login pertama</small>';
+  return `<tr><td>${esc(r.username)}<small>${ago(r.last_login)}</small></td><td class="mono" style="color:var(--mt)">••••••••</td><td>${hw}</td><td>${ex}</td>
+  <td><span class="st ${r.display}"><i class="mk ${r.display}"></i>${LBL[r.display]}</span></td><td><div class="acts" data-id="${r.id}">
+  ${r.status==='paused'?'<button data-a="resume">Resume</button>':'<button data-a="pause">Pause</button>'}
+  ${r.status==='banned'?'<button data-a="unban">Unban</button>':'<button data-a="ban">Ban HWID</button>'}
+  <button data-a="resethwid">Reset HWID</button><button data-a="extend">Extend</button><button data-a="delete">Delete</button></div></td></tr>`}).join('')
+  ||`<tr><td colspan="6" class="empty">${D.rows.length?'Tidak ada license yang cocok dengan filter ini.':'Belum ada license. Klik "Buat license" untuk menambahkan yang pertama.'}</td></tr>`}
+$('tabs').onclick=e=>{const b=e.target.closest('[data-f]');if(b){F=b.dataset.f;render()}};
+$('q').oninput=render;
+async function act(id,a,body){await api(`/admin/api/licenses/${id}/${a}`,'POST',body);toast(DONE[a]);load()}
+$('tb').onclick=e=>{const h=e.target.closest('[data-copy]');if(h)return copy(h.dataset.copy,'HWID disalin');
+ const b=e.target.closest('[data-a]');if(!b)return;const id=b.parentNode.dataset.id,a=b.dataset.a;
+ if(a==='extend'){extId=id;seg('seg-ext','days');$('d-ext').showModal()}else if(a==='ban'||a==='delete')arm(b,()=>act(id,a));else act(id,a)};
+document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>b.closest('dialog').close());
+$('new').onclick=()=>{seg('seg-new','days');$('d-new').showModal()};
+$('f-new').onsubmit=async()=>{const u=$('seg-new').dataset.v;try{const j=await api('/admin/api/licenses','POST',{username:$('nu').value,password:$('np').value,unit:u,amount:u==='lifetime'?0:$('new-amt').value});
+ lastCred=`${j.username} / ${j.password}`;$('n-u').textContent=j.username;$('n-p').textContent=j.password;$('note').hidden=false;$('nu').value=$('np').value='';load()}catch{}};
+$('f-ext').onsubmit=()=>act(extId,'extend',{unit:$('seg-ext').dataset.v,amount:$('ext-amt').value});
+$('n-copy').onclick=()=>copy(lastCred,'Login disalin');
+if(T)load();
+</script></body></html>
